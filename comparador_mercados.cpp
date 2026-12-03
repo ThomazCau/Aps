@@ -160,7 +160,7 @@ int main()
              << " | Valor: R$ " << mercado1.produtos[i].valor << endl;
     }
     float totalC = soma(mercado1);
-    cout << "A Media e: " << totalC << endl;
+    cout << "Total:: " << totalC << endl;
 
     // conjunto que exibe as tabelas de produto dos mercados
     Mercado mercado2 = Guanabara();
@@ -171,7 +171,7 @@ int main()
              << " | Valor: R$ " << mercado2.produtos[i].valor << endl;
     }
     float totalG = soma(mercado2);
-    cout << "A Media e: " << totalG << endl;
+    cout << "Total: " << totalG << endl;
 
     // conjunto que exibe as tabelas de produto dos mercados
     Mercado mercado3 = Mundial();
@@ -182,7 +182,7 @@ int main()
              << " | Valor: R$ " << mercado3.produtos[i].valor << endl;
     }
     float totalM = soma(mercado3);
-    cout << "A Media e: " << totalM << endl;
+    cout << "Total: " << totalM << endl;
 
     // conjunto que exibe as tabelas de produto dos mercados
     Mercado mercado4 = Prezunic();
@@ -193,7 +193,7 @@ int main()
              << " | Valor: R$ " << mercado4.produtos[i].valor << endl;
     }
     float totalP = soma(mercado4);
-    cout << "A Media e: " << totalP << endl;
+    cout << "Total: " << totalP << endl;
 
     // passa os valores de cada produto para a media ser calculada
     float MediaArroz = calcularMedia(5.10, 4.98, 5.02, 4.87);
